@@ -1,0 +1,2 @@
+# DukanSathiEnterprise-AutoUpdatesReleases
+DukanSathiEnterprise-AutoUpdatesReleases , An inventory management software
